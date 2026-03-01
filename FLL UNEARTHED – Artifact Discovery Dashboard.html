@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://127.0.0.1:5000/ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>FLL UNEARTHED – Artifact Discovery Dashboard</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="./FLL UNEARTHED – Artifact Discovery Dashboard_files/leaflet.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0b0b0b;
+            color: white;
+            text-align: center;
+        }
+
+        h1 {
+            background: linear-gradient(90deg, orange, gold);
+            padding: 20px;
+            margin: 0;
+            color: white;
+        }
+
+        h2 {
+            margin-top: 40px;
+            color: #f5c542;
+        }
+
+        #map {
+            height: 500px;
+            width: 95%;
+            margin: 30px auto;
+            border: 3px solid orange;
+            border-radius: 12px;
+        }
+
+        table {
+            width: 90%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: #1a1a1a;
+        }
+
+        th {
+            background-color: orange;
+            color: black;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            border: 1px solid #333;
+        }
+
+        tr:hover {
+            background-color: #2a2a2a;
+        }
+
+        img {
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body data-new-gr-c-s-check-loaded="14.1275.0" data-gr-ext-installed="" class="">
+
+<h1>🌍 FLL UNEARTHED – Artifact Discovery Dashboard 🏺</h1>
+
+<!-- MAP -->
+<div id="map" class="leaflet-container leaflet-touch leaflet-retina leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" tabindex="0" style="position: relative;"><div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(1305.69px, 1030.34px, 0px);"><div class="leaflet-pane leaflet-tile-pane"><div class="leaflet-layer " style="z-index: 1; opacity: 1;"><div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 18; transform: translate3d(969px, 518px, 0px) scale(1);"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52603.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1908px, -1370px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52603(1).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1652px, -1370px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52604.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1908px, -1114px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52604(1).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1652px, -1114px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52603(2).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-2164px, -1370px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52603(3).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1396px, -1370px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52604(2).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-2164px, -1114px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52604(3).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1396px, -1114px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52605.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1908px, -858px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52605(1).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1652px, -858px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52605(2).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-2164px, -858px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52605(3).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1396px, -858px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52604(4).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-2420px, -1114px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52604(5).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1140px, -1114px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52603(4).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-2420px, -1370px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52603(5).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1140px, -1370px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52605(4).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-2420px, -858px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52605(5).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1140px, -858px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52602.png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1908px, -1626px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52602(1).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1652px, -1626px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52602(2).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-2164px, -1626px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52602(3).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1396px, -1626px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52602(4).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-2420px, -1626px, 0px); opacity: 1;"><img alt="" src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/52602(5).png" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-1140px, -1626px, 0px); opacity: 1;"></div><div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 17; transform: translate3d(-8px, -43px, 0px) scale(0.5);"></div></div></div><div class="leaflet-pane leaflet-overlay-pane"></div><div class="leaflet-pane leaflet-shadow-pane"><img src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/marker-shadow.png" class="leaflet-marker-shadow leaflet-zoom-animated" alt="" style="margin-left: -12px; margin-top: -41px; width: 41px; height: 41px; transform: translate3d(-1169px, -1466px, 0px);"><img src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/marker-shadow.png" class="leaflet-marker-shadow leaflet-zoom-animated" alt="" style="margin-left: -12px; margin-top: -41px; width: 41px; height: 41px; transform: translate3d(-796px, -528px, 0px);"><img src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/marker-shadow.png" class="leaflet-marker-shadow leaflet-zoom-animated" alt="" style="margin-left: -12px; margin-top: -41px; width: 41px; height: 41px; transform: translate3d(-796px, -528px, 0px);"></div><div class="leaflet-pane leaflet-marker-pane"><img src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/marker-icon-2x.png" class="leaflet-marker-icon leaflet-zoom-animated leaflet-interactive" alt="Marker" tabindex="0" role="button" style="margin-left: -12px; margin-top: -41px; width: 25px; height: 41px; transform: translate3d(-1169px, -1466px, 0px); z-index: -1466;"><img src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/marker-icon-2x.png" class="leaflet-marker-icon leaflet-zoom-animated leaflet-interactive" alt="Marker" tabindex="0" role="button" style="margin-left: -12px; margin-top: -41px; width: 25px; height: 41px; transform: translate3d(-796px, -528px, 0px); z-index: -528;"><img src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/marker-icon-2x.png" class="leaflet-marker-icon leaflet-zoom-animated leaflet-interactive" alt="Marker" tabindex="0" role="button" style="margin-left: -12px; margin-top: -41px; width: 25px; height: 41px; transform: translate3d(-796px, -528px, 0px); z-index: -528;"></div><div class="leaflet-pane leaflet-tooltip-pane"></div><div class="leaflet-pane leaflet-popup-pane"></div><div class="leaflet-proxy leaflet-zoom-animated" style="transform: translate3d(6.33172e+06px, 1.34664e+07px, 0px) scale(65536);"></div></div><div class="leaflet-control-container"><div class="leaflet-top leaflet-left"><div class="leaflet-control-zoom leaflet-bar leaflet-control"><a class="leaflet-control-zoom-in" href="http://127.0.0.1:5000/#" title="Zoom in" role="button" aria-label="Zoom in" aria-disabled="false"><span aria-hidden="true">+</span></a><a class="leaflet-control-zoom-out" href="http://127.0.0.1:5000/#" title="Zoom out" role="button" aria-label="Zoom out" aria-disabled="false"><span aria-hidden="true">−</span></a></div></div><div class="leaflet-top leaflet-right"></div><div class="leaflet-bottom leaflet-left"></div><div class="leaflet-bottom leaflet-right"><div class="leaflet-control-attribution leaflet-control"><a href="https://leafletjs.com/" title="A JavaScript library for interactive maps"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="12" height="8" viewBox="0 0 12 8" class="leaflet-attribution-flag"><path fill="#4C7BE1" d="M0 0h12v4H0z"></path><path fill="#FFD500" d="M0 4h12v3H0z"></path><path fill="#E0BC00" d="M0 7h12v1H0z"></path></svg> Leaflet</a> <span aria-hidden="true">|</span> © OpenStreetMap contributors</div></div></div></div>
+
+<!-- CONTINENT TABLES -->
+
+
+<h2>Unknown</h2>
+
+<table>
+    <tbody><tr>
+        <th>ID</th>
+        <th>Latitude</th>
+        <th>Longitude</th>
+        <th>Heading (°)</th>
+        <th>Image</th>
+        <th>Time Recorded</th>
+    </tr>
+
+    
+    <tr id="artifact-1" style="">
+        <td>1</td>
+        <td>33.4484</td>
+        <td>-112.074</td>
+        <td>None</td>
+        <td>
+            
+                No Image
+            
+        </td>
+        <td>2026-03-01 04:20:15</td>
+    </tr>
+    
+    <tr id="artifact-2">
+        <td>2</td>
+        <td>33.44</td>
+        <td>-112.07</td>
+        <td>90.0</td>
+        <td>
+            
+                <img src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/image.jpg" width="40">
+            
+        </td>
+        <td>2026-03-01 05:43:23</td>
+    </tr>
+    
+</tbody></table>
+
+
+
+<h2>North America</h2>
+
+<table>
+    <tbody><tr>
+        <th>ID</th>
+        <th>Latitude</th>
+        <th>Longitude</th>
+        <th>Heading (°)</th>
+        <th>Image</th>
+        <th>Time Recorded</th>
+    </tr>
+
+    
+    <tr id="artifact-3" style="">
+        <td>3</td>
+        <td>33.44</td>
+        <td>-112.07</td>
+        <td>90.0</td>
+        <td>
+            
+                <img src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/image.jpg" width="40">
+            
+        </td>
+        <td>2026-03-01 18:43:22</td>
+    </tr>
+    
+</tbody></table>
+
+
+
+<!-- Leaflet JS -->
+<script src="./FLL UNEARTHED – Artifact Discovery Dashboard_files/leaflet.js"></script>
+
+<script>
+    var map = L.map('map').setView([33.44, -112.07], 10);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '© OpenStreetMap contributors'
+    }).addTo(map);
+
+    
+        
+            var marker = L.marker([33.4484, -112.074]).addTo(map);
+
+            marker.bindPopup("<b>Artifact 1</b><br>Unknown");
+
+            marker.on("click", function() {
+                var row = document.getElementById("artifact-1");
+
+                if (row) {
+                    row.scrollIntoView({ behavior: "smooth", block: "center" });
+                    row.style.backgroundColor = "#ffe066";
+
+                    setTimeout(function() {
+                        row.style.backgroundColor = "";
+                    }, 2000);
+                }
+            });
+        
+            var marker = L.marker([33.44, -112.07]).addTo(map);
+
+            marker.bindPopup("<b>Artifact 2</b><br>Unknown");
+
+            marker.on("click", function() {
+                var row = document.getElementById("artifact-2");
+
+                if (row) {
+                    row.scrollIntoView({ behavior: "smooth", block: "center" });
+                    row.style.backgroundColor = "#ffe066";
+
+                    setTimeout(function() {
+                        row.style.backgroundColor = "";
+                    }, 2000);
+                }
+            });
+        
+    
+        
+            var marker = L.marker([33.44, -112.07]).addTo(map);
+
+            marker.bindPopup("<b>Artifact 3</b><br>North America");
+
+            marker.on("click", function() {
+                var row = document.getElementById("artifact-3");
+
+                if (row) {
+                    row.scrollIntoView({ behavior: "smooth", block: "center" });
+                    row.style.backgroundColor = "#ffe066";
+
+                    setTimeout(function() {
+                        row.style.backgroundColor = "";
+                    }, 2000);
+                }
+            });
+        
+    
+</script>
+
+
+</body><grammarly-desktop-integration data-grammarly-shadow-root="true"><template shadowrootmode="open"><style>
+      div.grammarly-desktop-integration {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+        -moz-user-select: none;
+        -webkit-user-select: none;
+        -ms-user-select:none;
+        user-select:none;
+      }
+
+      div.grammarly-desktop-integration:before {
+        content: attr(data-content);
+      }
+    </style><div aria-label="grammarly-integration" role="group" tabindex="-1" class="grammarly-desktop-integration" data-content="{&quot;mode&quot;:&quot;full&quot;,&quot;isActive&quot;:true,&quot;isUserDisabled&quot;:false}"></div></template></grammarly-desktop-integration></html>
